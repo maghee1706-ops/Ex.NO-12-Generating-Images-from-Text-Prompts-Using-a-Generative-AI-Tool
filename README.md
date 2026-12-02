@@ -27,6 +27,7 @@ Once satisfied with a generated image, click the download/save option on that im
 Record a short note on responsible use — avoid generating images of real identifiable people without consent, respect copyright when using outputs commercially, and always disclose when an image was AI-generated.
 ## SAMPLE OUTPUT SCREEN
 The screen below shows a sample text-to-image generator, with the prompt entered and four generated results ready to compare and save (shown here as placeholder thumbnails).
+
 prompt 1:
 A wooden treehouse built on a giant tree in a forest.
 A beautiful natural landscape with green trees.
