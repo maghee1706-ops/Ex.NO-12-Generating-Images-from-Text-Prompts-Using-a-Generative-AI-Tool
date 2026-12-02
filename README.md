@@ -27,7 +27,16 @@ Once satisfied with a generated image, click the download/save option on that im
 Record a short note on responsible use — avoid generating images of real identifiable people without consent, respect copyright when using outputs commercially, and always disclose when an image was AI-generated.
 ## SAMPLE OUTPUT SCREEN
 The screen below shows a sample text-to-image generator, with the prompt entered and four generated results ready to compare and save (shown here as placeholder thumbnails).
-<img width="520" height="384" alt="image" src="https://github.com/user-attachments/assets/78871ae6-6967-46e3-bf4e-ce8c2fc79581" />
+prompt 1:
+A wooden treehouse built on a giant tree in a forest.
+A beautiful natural landscape with green trees.
+<img width="1265" height="761" alt="Screenshot 2026-12-02 110804" src="https://github.com/user-attachments/assets/613c97c5-8cb6-4348-9f36-9180d65c3b6d" />
+prompt 2:
+A magnificent two-storey wooden treehouse built around an enormous ancient oak tree in a dense tropical forest. The treehouse features a spiral wooden staircase, a hanging rope bridge, large glass windows and a small balcony decorated with glowing lanterns. A crystal-clear waterfall flows over moss-covered rocks nearby, surrounded by colourful flowers, ferns and exotic plants. Tiny fireflies illuminate the forest as golden sunset rays pass through the thick green canopy. A small wooden swing hangs from a strong tree branch above a peaceful stream. Wide-angle cinematic composition, viewed from a slightly elevated perspective, photorealistic 3D rendering, rich natural textures, dramatic lighting and vibrant colours.
+
+<img width="1212" height="775" alt="Screenshot 2026-12-02 110913" src="https://github.com/user-attachments/assets/fb2c1711-fdd3-43c3-b8cc-9e126205b81d" />
+
+
 ## OUTPUT
 A set of AI-generated images produced from a written prompt, refined across two to three prompt iterations, with the final chosen image saved for use in the report.
 ## RESULT
